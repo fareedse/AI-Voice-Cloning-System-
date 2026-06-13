@@ -1,8 +1,33 @@
-TTS==0.22.0
+# # Core AI / ML
+# torch
+# torchaudio
+# numpy
+# scipy
+
+# # Speech Recognition
+# openai-whisper
+
+# # Audio Processing
+# librosa
+# soundfile
+# pydub
+
+# # Transformers (optional advanced models)
+# transformers
+# accelerate
+
+# # HTTP / utilities
+# requests
+
+# # Optional but useful for real-time audio handling
+# ffmpeg-python
+
+TTS
 openai-whisper
 torch
 torchaudio
+langdetect
 numpy
-librosa
-soundfile
 scipy
+soundfile
+librosa
